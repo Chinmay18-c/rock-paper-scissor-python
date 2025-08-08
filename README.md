@@ -32,14 +32,16 @@ Rules: Rock beats Scissors, Scissors beat Paper, and Paper beats Rock.
 
 Choose rock, paper or scissors (or type 'exit' to quit): rock  
 You chose: rock  
+```
     _______  
 ---'   ____)  
       (_____)  
       (_____)  
       (____)  
 ---.__(___)
-
-Computer chose: paper  
+```
+Computer chose: paper
+```
      _______  
 ---'   ____)____  
           ______)  
@@ -47,6 +49,7 @@ Computer chose: paper
          _______)  
 ---.__________)  
 
+```
 You lose!  
 Score → You: 0 | Computer: 1
 
